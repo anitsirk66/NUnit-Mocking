@@ -1,0 +1,14 @@
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\bin\Debug\net8.0\Skeleton.exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\bin\Debug\net8.0\Skeleton.deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\bin\Debug\net8.0\Skeleton.runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\bin\Debug\net8.0\Skeleton.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\bin\Debug\net8.0\Skeleton.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\Skeleton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\Skeleton.AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\Skeleton.AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\Skeleton.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\Skeleton.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\refint\Skeleton.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\Skeleton.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\Skeleton.genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\Skeleton\Skeleton\obj\Debug\net8.0\ref\Skeleton.dll

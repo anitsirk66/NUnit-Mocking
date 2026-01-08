@@ -1,0 +1,28 @@
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\bin\Debug\net6.0\Project1.exe
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\bin\Debug\net6.0\Project1.deps.json
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\bin\Debug\net6.0\Project1.runtimeconfig.json
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\bin\Debug\net6.0\Project1.dll
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\bin\Debug\net6.0\Project1.pdb
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\Project1.GeneratedMSBuildEditorConfig.editorconfig
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\Project1.AssemblyInfoInputs.cache
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\Project1.AssemblyInfo.cs
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\Project1.csproj.CoreCompileInputs.cache
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\Project1.dll
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\refint\Project1.dll
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\Project1.pdb
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\Project1.genruntimeconfig.cache
+G:\2024-2025\11Б_II група\Изпитване 04.12\Project1\Project1\obj\Debug\net6.0\ref\Project1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\bin\Debug\net6.0\Project1.exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\bin\Debug\net6.0\Project1.deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\bin\Debug\net6.0\Project1.runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\bin\Debug\net6.0\Project1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\bin\Debug\net6.0\Project1.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\Project1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\Project1.AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\Project1.AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\Project1.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\Project1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\refint\Project1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\Project1.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\Project1.genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha 3 Vending Mashina\Project1\Project1\obj\Debug\net6.0\ref\Project1.dll

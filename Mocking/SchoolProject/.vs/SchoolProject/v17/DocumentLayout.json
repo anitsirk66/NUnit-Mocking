@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{491DDD87-0DD0-4605-B6FC-46F3548A6A73}|SchoolTests\\SchoolTests.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\schoolproject\\schooltests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{491DDD87-0DD0-4605-B6FC-46F3548A6A73}|SchoolTests\\SchoolTests.csproj|solutionrelative:schooltests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D2F9B10-F7EC-4D6C-BA2B-6AC771CC4B14}|SchoolProject\\SchoolProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\schoolproject\\schoolproject\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D2F9B10-F7EC-4D6C-BA2B-6AC771CC4B14}|SchoolProject\\SchoolProject.csproj|solutionrelative:schoolproject\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDB0317F-FF0A-4BD3-84BD-B86A84DA0599}|StudentTests\\StudentTests.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\schoolproject\\studenttests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDB0317F-FF0A-4BD3-84BD-B86A84DA0599}|StudentTests\\StudentTests.csproj|solutionrelative:studenttests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D2F9B10-F7EC-4D6C-BA2B-6AC771CC4B14}|SchoolProject\\SchoolProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\schoolproject\\schoolproject\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D2F9B10-F7EC-4D6C-BA2B-6AC771CC4B14}|SchoolProject\\SchoolProject.csproj|solutionrelative:schoolproject\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D2F9B10-F7EC-4D6C-BA2B-6AC771CC4B14}|SchoolProject\\SchoolProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\schoolproject\\schoolproject\\istudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D2F9B10-F7EC-4D6C-BA2B-6AC771CC4B14}|SchoolProject\\SchoolProject.csproj|solutionrelative:schoolproject\\istudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D2F9B10-F7EC-4D6C-BA2B-6AC771CC4B14}|SchoolProject\\SchoolProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\schoolproject\\schoolproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D2F9B10-F7EC-4D6C-BA2B-6AC771CC4B14}|SchoolProject\\SchoolProject.csproj|solutionrelative:schoolproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 239,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "School.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolProject\\School.cs",
+              "RelativeDocumentMoniker": "SchoolProject\\School.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolProject\\School.cs",
+              "RelativeToolTip": "SchoolProject\\School.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowDYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T22:00:45.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IStudent.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolProject\\IStudent.cs",
+              "RelativeDocumentMoniker": "SchoolProject\\IStudent.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolProject\\IStudent.cs",
+              "RelativeToolTip": "SchoolProject\\IStudent.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T12:33:14.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "SchoolTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolTests\\UnitTest1.cs",
+              "RelativeToolTip": "SchoolTests\\UnitTest1.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswE8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T12:27:12.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\StudentTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "StudentTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\StudentTests\\UnitTest1.cs",
+              "RelativeToolTip": "StudentTests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T12:18:48.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolProject\\Student.cs",
+              "RelativeDocumentMoniker": "SchoolProject\\Student.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolProject\\Student.cs",
+              "RelativeToolTip": "SchoolProject\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T13:07:01.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolProject\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolProject\\Program.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\SchoolProject\\SchoolProject\\Program.cs",
+              "RelativeToolTip": "SchoolProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T13:06:34.944Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

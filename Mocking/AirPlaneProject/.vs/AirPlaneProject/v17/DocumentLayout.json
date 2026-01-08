@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDAED40-31E7-43DD-8457-2DFD2A428BAB}|AirplaneTests\\AirplaneTests.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\airplaneproject\\airplanetests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DDAED40-31E7-43DD-8457-2DFD2A428BAB}|AirplaneTests\\AirplaneTests.csproj|solutionrelative:airplanetests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1857E668-0CC4-42AD-81C9-9B4A78CA8011}|AirPlaneProject\\AirPlaneProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\airplaneproject\\airplaneproject\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1857E668-0CC4-42AD-81C9-9B4A78CA8011}|AirPlaneProject\\AirPlaneProject.csproj|solutionrelative:airplaneproject\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1857E668-0CC4-42AD-81C9-9B4A78CA8011}|AirPlaneProject\\AirPlaneProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\airplaneproject\\airplaneproject\\engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1857E668-0CC4-42AD-81C9-9B4A78CA8011}|AirPlaneProject\\AirPlaneProject.csproj|solutionrelative:airplaneproject\\engine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C10082A-752E-485D-83A4-2B858AE4E452}|EngineTests\\EngineTests.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\airplaneproject\\enginetests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C10082A-752E-485D-83A4-2B858AE4E452}|EngineTests\\EngineTests.csproj|solutionrelative:enginetests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1857E668-0CC4-42AD-81C9-9B4A78CA8011}|AirPlaneProject\\AirPlaneProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\airplaneproject\\airplaneproject\\iengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1857E668-0CC4-42AD-81C9-9B4A78CA8011}|AirPlaneProject\\AirPlaneProject.csproj|solutionrelative:airplaneproject\\iengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1857E668-0CC4-42AD-81C9-9B4A78CA8011}|AirPlaneProject\\AirPlaneProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\airplaneproject\\airplaneproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1857E668-0CC4-42AD-81C9-9B4A78CA8011}|AirPlaneProject\\AirPlaneProject.csproj|solutionrelative:airplaneproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 239,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEngine.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirPlaneProject\\IEngine.cs",
+              "RelativeDocumentMoniker": "AirPlaneProject\\IEngine.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirPlaneProject\\IEngine.cs",
+              "RelativeToolTip": "AirPlaneProject\\IEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-28T08:40:19.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Engine.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirPlaneProject\\Engine.cs",
+              "RelativeDocumentMoniker": "AirPlaneProject\\Engine.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirPlaneProject\\Engine.cs",
+              "RelativeToolTip": "AirPlaneProject\\Engine.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T10:21:26.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\EngineTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "EngineTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\EngineTests\\UnitTest1.cs",
+              "RelativeToolTip": "EngineTests\\UnitTest1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-28T08:34:08.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirplaneTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "AirplaneTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirplaneTests\\UnitTest1.cs",
+              "RelativeToolTip": "AirplaneTests\\UnitTest1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwC0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-28T08:31:02.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirPlaneProject\\Program.cs",
+              "RelativeDocumentMoniker": "AirPlaneProject\\Program.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirPlaneProject\\Program.cs",
+              "RelativeToolTip": "AirPlaneProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T08:59:00.12Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 232,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Airplane.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirPlaneProject\\Airplane.cs",
+              "RelativeDocumentMoniker": "AirPlaneProject\\Airplane.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\AirPlaneProject\\AirPlaneProject\\Airplane.cs",
+              "RelativeToolTip": "AirPlaneProject\\Airplane.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwBsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T10:21:00.017Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

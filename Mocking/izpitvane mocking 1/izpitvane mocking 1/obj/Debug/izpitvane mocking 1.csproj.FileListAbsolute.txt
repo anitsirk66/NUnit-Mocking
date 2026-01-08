@@ -1,0 +1,2 @@
+C:\Users\11B1_12\Documents\izpitvane mocking 1\izpitvane mocking 1\obj\Debug\izpitvane mocking 1.csproj.AssemblyReference.cache
+C:\Users\11B1_12\Documents\izpitvane mocking 1\izpitvane mocking 1\obj\Debug\izpitvane mocking 1.csproj.CoreCompileInputs.cache

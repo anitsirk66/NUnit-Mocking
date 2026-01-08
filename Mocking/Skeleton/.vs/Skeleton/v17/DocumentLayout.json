@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{407D70F3-0045-44DC-9CDC-96A72530F305}|Skeleton\\Skeleton.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\skeleton\\skeleton\\axe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407D70F3-0045-44DC-9CDC-96A72530F305}|Skeleton\\Skeleton.csproj|solutionrelative:skeleton\\axe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E87CC36F-C0F0-41B8-A549-017E4E161D37}|AxeTests\\AxeTests.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\skeleton\\axetests\\axetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E87CC36F-C0F0-41B8-A549-017E4E161D37}|AxeTests\\AxeTests.csproj|solutionrelative:axetests\\axetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E87CC36F-C0F0-41B8-A549-017E4E161D37}|AxeTests\\AxeTests.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\skeleton\\axetests\\iaxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E87CC36F-C0F0-41B8-A549-017E4E161D37}|AxeTests\\AxeTests.csproj|solutionrelative:axetests\\iaxe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407D70F3-0045-44DC-9CDC-96A72530F305}|Skeleton\\Skeleton.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\skeleton\\skeleton\\dummy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407D70F3-0045-44DC-9CDC-96A72530F305}|Skeleton\\Skeleton.csproj|solutionrelative:skeleton\\dummy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13F4668A-C940-4C2D-89B5-399BEA0A4251}|DummyTests\\DummyTests.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\skeleton\\dummytests\\dummytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13F4668A-C940-4C2D-89B5-399BEA0A4251}|DummyTests\\DummyTests.csproj|solutionrelative:dummytests\\dummytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407D70F3-0045-44DC-9CDC-96A72530F305}|Skeleton\\Skeleton.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\skeleton\\skeleton\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407D70F3-0045-44DC-9CDC-96A72530F305}|Skeleton\\Skeleton.csproj|solutionrelative:skeleton\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0399B7C1-8043-40C4-9B4F-926FA4392F5E}|HeroTestProject\\TestProject.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\skeleton\\herotestproject\\herotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0399B7C1-8043-40C4-9B4F-926FA4392F5E}|HeroTestProject\\TestProject.csproj|solutionrelative:herotestproject\\herotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407D70F3-0045-44DC-9CDC-96A72530F305}|Skeleton\\Skeleton.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\mocking\\skeleton\\skeleton\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407D70F3-0045-44DC-9CDC-96A72530F305}|Skeleton\\Skeleton.csproj|solutionrelative:skeleton\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 185,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAxe.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\AxeTests\\IAxe.cs",
+              "RelativeDocumentMoniker": "AxeTests\\IAxe.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\AxeTests\\IAxe.cs",
+              "RelativeToolTip": "AxeTests\\IAxe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T17:14:05.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DummyTests.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\DummyTests\\DummyTests.cs",
+              "RelativeDocumentMoniker": "DummyTests\\DummyTests.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\DummyTests\\DummyTests.cs",
+              "RelativeToolTip": "DummyTests\\DummyTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T16:13:27.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AxeTests.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\AxeTests\\AxeTests.cs",
+              "RelativeDocumentMoniker": "AxeTests\\AxeTests.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\AxeTests\\AxeTests.cs",
+              "RelativeToolTip": "AxeTests\\AxeTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T16:12:17.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Axe.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\Skeleton\\Axe.cs",
+              "RelativeDocumentMoniker": "Skeleton\\Axe.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\Skeleton\\Axe.cs",
+              "RelativeToolTip": "Skeleton\\Axe.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T16:07:24.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HeroTests.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\HeroTestProject\\HeroTests.cs",
+              "RelativeDocumentMoniker": "HeroTestProject\\HeroTests.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\HeroTestProject\\HeroTests.cs",
+              "RelativeToolTip": "HeroTestProject\\HeroTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T16:09:41.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dummy.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\Skeleton\\Dummy.cs",
+              "RelativeDocumentMoniker": "Skeleton\\Dummy.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\Skeleton\\Dummy.cs",
+              "RelativeToolTip": "Skeleton\\Dummy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T16:07:29.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Hero.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\Skeleton\\Hero.cs",
+              "RelativeDocumentMoniker": "Skeleton\\Hero.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\Skeleton\\Hero.cs",
+              "RelativeToolTip": "Skeleton\\Hero.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T16:07:20.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\Skeleton\\Program.cs",
+              "RelativeDocumentMoniker": "Skeleton\\Program.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\Mocking\\Skeleton\\Skeleton\\Program.cs",
+              "RelativeToolTip": "Skeleton\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T12:27:52.093Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

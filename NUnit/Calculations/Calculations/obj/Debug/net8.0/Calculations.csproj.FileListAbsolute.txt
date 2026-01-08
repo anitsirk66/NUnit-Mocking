@@ -1,0 +1,14 @@
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\bin\Debug\net8.0\Calculations.exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\bin\Debug\net8.0\Calculations.deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\bin\Debug\net8.0\Calculations.runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\bin\Debug\net8.0\Calculations.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\bin\Debug\net8.0\Calculations.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\Calculations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\Calculations.AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\Calculations.AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\Calculations.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\Calculations.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\refint\Calculations.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\Calculations.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\Calculations.genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Calculations\Calculations\obj\Debug\net8.0\ref\Calculations.dll

@@ -1,0 +1,28 @@
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\bin\Debug\net8.0\Zadacha1.exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\bin\Debug\net8.0\Zadacha1.deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\bin\Debug\net8.0\Zadacha1.runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\bin\Debug\net8.0\Zadacha1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\bin\Debug\net8.0\Zadacha1.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\Zadacha1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\Zadacha1.AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\Zadacha1.AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\Zadacha1.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\Zadacha1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\refint\Zadacha1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\Zadacha1.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\Zadacha1.genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1\Zadacha1\obj\Debug\net8.0\ref\Zadacha1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\bin\Debug\net8.0\Zadacha1.exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\bin\Debug\net8.0\Zadacha1.deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\bin\Debug\net8.0\Zadacha1.runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\bin\Debug\net8.0\Zadacha1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\bin\Debug\net8.0\Zadacha1.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\Zadacha1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\Zadacha1.AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\Zadacha1.AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\Zadacha1.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\Zadacha1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\refint\Zadacha1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\Zadacha1.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\Zadacha1.genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\zadachi\Zadacha1 Series\Zadacha1\obj\Debug\net8.0\ref\Zadacha1.dll

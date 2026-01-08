@@ -1,0 +1,28 @@
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\11B1_12\Documents\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\izpitvane mocking 1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll

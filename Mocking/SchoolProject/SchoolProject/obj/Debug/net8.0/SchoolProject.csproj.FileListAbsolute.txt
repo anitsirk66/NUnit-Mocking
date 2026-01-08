@@ -1,0 +1,56 @@
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.exe
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.deps.json
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.runtimeconfig.json
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.dll
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.pdb
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.GeneratedMSBuildEditorConfig.editorconfig
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfoInputs.cache
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfo.cs
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.csproj.CoreCompileInputs.cache
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.dll
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\refint\SchoolProject.dll
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.pdb
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.genruntimeconfig.cache
+G:\2024-2025\12Б_СИ\SchoolProject\SchoolProject\obj\Debug\net8.0\ref\SchoolProject.dll
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.exe
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.deps.json
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.runtimeconfig.json
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.dll
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.pdb
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.GeneratedMSBuildEditorConfig.editorconfig
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfoInputs.cache
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfo.cs
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.csproj.CoreCompileInputs.cache
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.dll
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\refint\SchoolProject.dll
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.pdb
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.genruntimeconfig.cache
+G:\2024-2025\12Б_СИ\06.01\SchoolProject\SchoolProject\obj\Debug\net8.0\ref\SchoolProject.dll
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.exe
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.deps.json
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.runtimeconfig.json
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.dll
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.pdb
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfoInputs.cache
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfo.cs
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.csproj.CoreCompileInputs.cache
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.dll
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\refint\SchoolProject.dll
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.pdb
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.genruntimeconfig.cache
+C:\Users\Student6\Documents\kristina stoyanova\RS\SchoolProject\SchoolProject\obj\Debug\net8.0\ref\SchoolProject.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\bin\Debug\net8.0\SchoolProject.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\refint\SchoolProject.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\SchoolProject.genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\Mocking\SchoolProject\SchoolProject\obj\Debug\net8.0\ref\SchoolProject.dll

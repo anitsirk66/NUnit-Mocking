@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5762D42F-016D-4EC9-8EE4-E953EB189238}|UnitTest\\UnitTest.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\nunit\\zadachi\\zadacha 2 dough\\unittest\\toppingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5762D42F-016D-4EC9-8EE4-E953EB189238}|UnitTest\\UnitTest.csproj|solutionrelative:unittest\\toppingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87793AB-E213-4FE9-9977-5C93675B65BB}|Zadacha 2\\Zadacha 2.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\nunit\\zadachi\\zadacha 2 dough\\zadacha 2\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B87793AB-E213-4FE9-9977-5C93675B65BB}|Zadacha 2\\Zadacha 2.csproj|solutionrelative:zadacha 2\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5762D42F-016D-4EC9-8EE4-E953EB189238}|UnitTest\\UnitTest.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\nunit\\zadachi\\zadacha 2 dough\\unittest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5762D42F-016D-4EC9-8EE4-E953EB189238}|UnitTest\\UnitTest.csproj|solutionrelative:unittest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87793AB-E213-4FE9-9977-5C93675B65BB}|Zadacha 2\\Zadacha 2.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\nunit\\zadachi\\zadacha 2 dough\\zadacha 2\\dough.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B87793AB-E213-4FE9-9977-5C93675B65BB}|Zadacha 2\\Zadacha 2.csproj|solutionrelative:zadacha 2\\dough.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B87793AB-E213-4FE9-9977-5C93675B65BB}|Zadacha 2\\Zadacha 2.csproj|c:\\users\\krisi\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\rs\\nunit\\zadachi\\zadacha 2 dough\\zadacha 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B87793AB-E213-4FE9-9977-5C93675B65BB}|Zadacha 2\\Zadacha 2.csproj|solutionrelative:zadacha 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ToppingTests.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\UnitTest\\ToppingTests.cs",
+              "RelativeDocumentMoniker": "UnitTest\\ToppingTests.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\UnitTest\\ToppingTests.cs",
+              "RelativeToolTip": "UnitTest\\ToppingTests.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T06:40:22.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Topping.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\Zadacha 2\\Topping.cs",
+              "RelativeDocumentMoniker": "Zadacha 2\\Topping.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\Zadacha 2\\Topping.cs",
+              "RelativeToolTip": "Zadacha 2\\Topping.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAmwA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T06:25:02.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\UnitTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTest\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\UnitTest\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTest\\UnitTest1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-05T06:11:51.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dough.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\Zadacha 2\\Dough.cs",
+              "RelativeDocumentMoniker": "Zadacha 2\\Dough.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\Zadacha 2\\Dough.cs",
+              "RelativeToolTip": "Zadacha 2\\Dough.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T06:14:39.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\Zadacha 2\\Program.cs",
+              "RelativeDocumentMoniker": "Zadacha 2\\Program.cs",
+              "ToolTip": "C:\\Users\\krisi\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\11th grade\\RS\\NUnit\\zadachi\\Zadacha 2 Dough\\Zadacha 2\\Program.cs",
+              "RelativeToolTip": "Zadacha 2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T06:14:31.209Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\bin\Debug\net8.0\Skeleton shit.exe
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\bin\Debug\net8.0\Skeleton shit.deps.json
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\bin\Debug\net8.0\Skeleton shit.runtimeconfig.json
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\bin\Debug\net8.0\Skeleton shit.dll
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\bin\Debug\net8.0\Skeleton shit.pdb
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\Skeleton shit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\Skeleton shit.AssemblyInfoInputs.cache
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\Skeleton shit.AssemblyInfo.cs
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\Skeleton shit.csproj.CoreCompileInputs.cache
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\Skeleton shit.dll
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\refint\Skeleton shit.dll
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\Skeleton shit.pdb
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\Skeleton shit.genruntimeconfig.cache
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton shit\Skeleton shit\obj\Debug\net8.0\ref\Skeleton shit.dll
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.exe
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.deps.json
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.runtimeconfig.json
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.dll
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.pdb
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.AssemblyInfoInputs.cache
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.AssemblyInfo.cs
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.csproj.CoreCompileInputs.cache
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.dll
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\refint\Skeleton shit.dll
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.pdb
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.genruntimeconfig.cache
+C:\Users\Student6\Documents\kristina stoyanova\Skeleton (RS NUnit tests)\Skeleton shit\obj\Debug\net8.0\ref\Skeleton shit.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\bin\Debug\net8.0\Skeleton shit.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\refint\Skeleton shit.dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\Skeleton shit.genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\Skeleton (arsenal)\Skeleton shit\obj\Debug\net8.0\ref\Skeleton shit.dll

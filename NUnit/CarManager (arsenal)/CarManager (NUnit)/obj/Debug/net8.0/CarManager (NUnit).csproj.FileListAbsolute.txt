@@ -1,0 +1,28 @@
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).exe
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).deps.json
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).runtimeconfig.json
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).dll
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).pdb
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).AssemblyInfoInputs.cache
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).AssemblyInfo.cs
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).csproj.CoreCompileInputs.cache
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).dll
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\refint\CarManager (NUnit).dll
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).pdb
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).genruntimeconfig.cache
+C:\Users\Student6\Documents\kristina stoyanova\CarManager (NUnit)\CarManager (NUnit)\obj\Debug\net8.0\ref\CarManager (NUnit).dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).exe
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).deps.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).runtimeconfig.json
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\bin\Debug\net8.0\CarManager (NUnit).pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).AssemblyInfoInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).AssemblyInfo.cs
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\refint\CarManager (NUnit).dll
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).pdb
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\CarManager (NUnit).genruntimeconfig.cache
+C:\Users\krisi\OneDrive\Документи\11th grade\RS\NUnit Testing\CarManager (arsenal)\CarManager (NUnit)\obj\Debug\net8.0\ref\CarManager (NUnit).dll

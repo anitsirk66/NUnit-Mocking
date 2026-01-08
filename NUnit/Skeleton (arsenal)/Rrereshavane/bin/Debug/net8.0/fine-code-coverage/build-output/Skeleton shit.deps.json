@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Skeleton shit/1.0.0": {
+        "runtime": {
+          "Skeleton shit.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Skeleton shit/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
